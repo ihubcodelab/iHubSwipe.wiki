@@ -13,3 +13,6 @@ In order to get working on this project, it's important to know how to get a goo
 Next, select Gradle from the list of defaults, and for the Gradle Project Field, use the folder looking icon (not the ... icon!) to select our project, `swipe`. One selected you can add a task to `Tasks`, and it should autocomplete for you. There are a few different tasks you could write scripts for, or you could even combine a couple! Look into how Gradle works if you want to learn more.
 
 The tasks you will want for sure are `run` and `shadowJar`; you should make a Gradle script for each of them. Run is pretty self-explanatory, shadowJar will create a jar file that can be run on other machines, this is what you want to distribute. The outputted jar will be found at `swipe/build/libs/iHub Swipe.jar`
+
+### NOTE
+Change the version number with significant releases, found in the `Main.java` file and in the `build.gradle` file
